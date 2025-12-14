@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hamza Website</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Ameer Hamza</a>
+  
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="expertise.html">Expertise</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-section">
+      <h1>Contact</h1>
+      <p class="muted">Want to work together? Send a message — I'll reply within a few days.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required placeholder="Your full name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project"></textarea>
+        </div>
+
+        <div class="center">
+          <button type="submit" class="btn primary">Send message</button>
+        </div>
+
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+
+      <hr />
+
+      <div class="contact-details">
+        <p><strong>Email:</strong> <a href="mailto:youremail@example.com">ah0260049@gmail.com</a></p>
+        <p><strong>Phone:</strong> +92 3429096036</p>
+        <p><strong>Location:</strong> Peshawar, Pakistan</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year5"></span> Ameer Hamza</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
